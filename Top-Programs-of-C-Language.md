@@ -93,3 +93,7 @@ Output:
 Enter the number to check prime:56
 
 Number is not prime
+
+Enter the number to check prime:23
+
+Number is prime
