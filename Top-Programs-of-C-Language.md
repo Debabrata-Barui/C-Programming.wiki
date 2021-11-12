@@ -6,7 +6,7 @@ There are two ways to write the fibonacci series program:
 * Fibonacci Series without recursion
 * Fibonacci Series using recursion
 
-## Fibonacci Series in C without recursion
+### Fibonacci Series in C without recursion
 Let's see the fibonacci series program in c without recursion.
 #include<stdio.h>    
 int main()    
@@ -32,7 +32,7 @@ Enter the number of elements:15
 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 
 
 
-## Fibonacci Series using recursion in C
+### Fibonacci Series using recursion in C
 Let's see the fibonacci series program in c using recursion.
 
  #include<stdio.h>    
@@ -101,7 +101,7 @@ Number is prime
 ## Palindrome program in C
 A palindrome number is a number that is same after reverse. For example 121, 34543, 343, 131, 48984 are the palindrome numbers.
 
-# Palindrome number algorithm
+### Palindrome number algorithm
 Get the number from user
 Hold the number in temporary variable
 Reverse the number
@@ -151,7 +151,7 @@ There are many ways to write the factorial program in c language. Let's see the 
 * Factorial Program using loop
 * Factorial Program using recursion
 
-Factorial Program using loop
+### Factorial Program using loop
 Let's see the factorial Program using loop.
 
 #include<stdio.h>  
@@ -170,3 +170,32 @@ Output:
 
 Enter a number: 5
 Factorial of 5 is: 120
+
+### Factorial Program using recursion in C
+Let's see the factorial program in c using recursion.
+
+#include<stdio.h>  
+  
+long factorial(int n)  
+{  
+  if (n == 0)  
+    return 1;  
+  else  
+    return(n * factorial(n-1));  
+}  
+   
+void main()  
+{  
+  int number;  
+  long fact;  
+  printf("Enter a number: ");  
+  scanf("%d", &number);   
+   
+  fact = factorial(number);  
+  printf("Factorial of %d is %ld\n", number, fact);  
+  return 0;  
+}  
+Output:
+
+Enter a number: 6
+Factorial of 5 is: 720
