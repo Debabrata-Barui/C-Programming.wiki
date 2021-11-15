@@ -409,21 +409,33 @@ hello world
 
 ##C Program to Find LCM of two Numbers
 #include <stdio.h>
-int main() {
-    int n1, n2, max;
-    printf("Enter two positive integers: ");
-    scanf("%d %d", &n1, &n2);
 
-    // maximum number between n1 and n2 is stored in max
-    max = (n1 > n2) ? n1 : n2;
+int main()
+{
+    int a,b,max;
+    printf("Enter two number : ");
+    scanf("%d %d", &a, &b);
 
-    while (1) {
-        if (max % n1 == 0 && max % n2 == 0) {
-            printf("The LCM of %d and %d is %d.", n1, n2, max);
+    if(a>b)
+    {
+        max=a;
+    }
+    else
+    {
+        max=b;
+    }
+
+    while(1)
+    {
+        if(max%a == 0 && max%b == 0)
+        {
+            printf("The LCM of %d and %d is : %d", a,b,max);
             break;
         }
-        ++max;
+        max++;
+
     }
+
     return 0;
 }
 
